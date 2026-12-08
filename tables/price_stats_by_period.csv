@@ -1,0 +1,4 @@
+split,count,mean,min,max
+train,6882,47.96,9.1,143.95
+validation,509,67.78,50.57,86.07
+test,1751,77.18,9.12,138.21

@@ -1,0 +1,10 @@
+setting,min_calm,event,onset,end,days
+lower quartile,10,COVID-19,2020-03-06,2020-06-12,67
+lower quartile,10,Russian invasion of Ukraine,2022-02-25,2022-05-12,52
+lower quartile,10,War in the Middle East,2026-03-02,2026-11-09,176
+median (main),23,COVID-19,2020-03-06,2020-06-12,67
+median (main),23,Russian invasion of Ukraine,2022-02-25,2022-05-12,52
+median (main),23,War in the Middle East,2026-03-02,2026-11-09,176
+upper quartile,65,COVID-19,2020-03-06,2020-11-10,173
+upper quartile,65,Russian invasion of Ukraine,2022-02-25,2022-09-28,148
+upper quartile,65,War in the Middle East,2026-03-02,2026-11-09,176
